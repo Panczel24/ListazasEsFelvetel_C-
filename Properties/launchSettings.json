@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "WPF": {
+      "commandName": "Project"
+    },
+    "Consol": {
+      "commandName": "Project",
+      "commandLineArgs": "--stat"
+    }
+  }
+}
